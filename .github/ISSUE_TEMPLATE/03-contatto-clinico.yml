@@ -1,0 +1,40 @@
+name: Contatto da clinici e terapisti
+description: Logopedisti, neurologi, fisioterapisti, ricercatori che vogliono dare un parere o collaborare.
+title: "[clinico] "
+labels: ["clinico"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Questa issue è **pubblica**. Non inserire informazioni su pazienti, nemmeno anonimizzate a mano.
+        Eco Mnemonico è uno strumento di benessere, non un dispositivo diagnostico ([ADR-0002](https://github.com/TAO0AT/Eco-Mnemonico/blob/main/docs/decisioni/ADR-0002-benessere-non-diagnosi.md)).
+  - type: input
+    id: ruolo
+    attributes:
+      label: Ruolo e ambito
+      placeholder: Logopedista, ambulatorio Parkinson
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Cosa proponi
+      multiple: true
+      options:
+        - Parere su indizi e tempi
+        - Revisione della ricerca
+        - Collaborazione a uno studio futuro
+        - Altro
+    validations:
+      required: true
+  - type: textarea
+    id: messaggio
+    attributes:
+      label: Messaggio
+    validations:
+      required: true
+  - type: input
+    id: contatto
+    attributes:
+      label: Come ricontattarti (facoltativo)
+      description: Se preferisci non lasciare recapiti pubblici, scrivi solo "via issue".

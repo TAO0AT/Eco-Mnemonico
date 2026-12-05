@@ -1,0 +1,42 @@
+name: Proposta di scenario sintetico
+description: Un caso di blocco della parola da aggiungere a reference/tests/scenarios.json.
+title: "[scenario] "
+labels: ["scenario"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Lo scenario deve essere **inventato**. Niente frasi riprese da persone reali, nemmeno modificate.
+  - type: checkboxes
+    id: sintetico
+    attributes:
+      label: Conferma
+      options:
+        - label: Dichiaro che lo scenario è sintetico e non deriva da registrazioni o trascrizioni di persone reali.
+          required: true
+  - type: textarea
+    id: frase
+    attributes:
+      label: Frase e punto del blocco
+      description: La frase com'è detta, con il punto in cui la parola non arriva e la durata della pausa.
+      placeholder: "Passami il... [pausa 2,5 s] ... quello per il pane"
+    validations:
+      required: true
+  - type: input
+    id: parola
+    attributes:
+      label: Parola cercata
+    validations:
+      required: true
+  - type: textarea
+    id: atteso
+    attributes:
+      label: Comportamento atteso
+      description: Il sistema deve dare un indizio? Quale? Oppure deve restare in silenzio?
+    validations:
+      required: true
+  - type: textarea
+    id: perche
+    attributes:
+      label: Perché è utile
+      description: Quale caso non coperto dagli scenari esistenti rappresenta.

@@ -1,0 +1,36 @@
+name: Errore nella ricerca o nei documenti
+description: Una cifra sbagliata, una fonte mancante o superata, un'affermazione non supportata.
+title: "[ricerca] "
+labels: ["ricerca"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie. Le correzioni accettate finiscono anche in `research/correzioni.md`.
+        **Non incollare dati, registrazioni o trascrizioni di persone reali** ([docs/07-dati.md](https://github.com/TAO0AT/Eco-Mnemonico/blob/main/docs/07-dati.md)).
+  - type: input
+    id: file
+    attributes:
+      label: File e sezione
+      placeholder: research/02-rilevamento-del-blocco.md
+    validations:
+      required: true
+  - type: textarea
+    id: attuale
+    attributes:
+      label: Cosa dice ora
+    validations:
+      required: true
+  - type: textarea
+    id: corretto
+    attributes:
+      label: Cosa dovrebbe dire
+    validations:
+      required: true
+  - type: input
+    id: fonte
+    attributes:
+      label: Fonte (DOI o link a fonte primaria)
+      description: Senza fonte primaria la correzione non può entrare.
+    validations:
+      required: true
