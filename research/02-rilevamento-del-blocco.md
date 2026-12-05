@@ -56,4 +56,5 @@ Gli scenari sintetici sono in [`reference/tests/scenarios.json`](../reference/te
 1. **Dati reali**: parlato di persone anziane, con Parkinson o MCI, con annotazione delle pause e dei momenti di ricerca della parola. Corpus candidati in [`04-dataset-italiani.md`](04-dataset-italiani.md).
 2. **Metrica**: precisione (quanti interventi erano davvero blocchi) prima del richiamo, perché i falsi positivi portano a spegnere l'app.
 3. **Riconoscimento del parlante**: senza, il rilevatore reagisce anche alle pause dell'interlocutore (R3, H-04).
-4. **Indizi acustici oltre al silenzio**: allungamenti di sillaba, riempitivi non trascritti, intonazione sospesa. Le feature eGeMAPS (openSMILE) sono lo standard per questo tipo di analisi.
+4. **Riempitivi che la trascrizione cancella.** Whisper tende a omettere «ehm» e simili, quindi le regole sui riempitivi possono non scattare mai (H-14). Un prototipo pubblico (Echo) affianca alla trascrizione un canale acustico per disfluenze e prolungamenti: vedi [`07-lavori-correlati.md`](07-lavori-correlati.md).
+5. **Indizi acustici oltre al silenzio**: allungamenti di sillaba, riempitivi non trascritti, intonazione sospesa. Le feature eGeMAPS (openSMILE) sono lo standard per questo tipo di analisi.

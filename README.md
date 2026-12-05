@@ -59,6 +59,12 @@ flowchart LR
 
 Dettagli in [`docs/02-architettura.md`](docs/02-architettura.md).
 
+## Cosa c'è già, e cosa è nuovo
+
+Rilevare un blocco nel parlato in tempo reale non è nuovo: c'è almeno un prototipo pubblico che lo fa fondendo trascrizione e VAD, e diversi sistemi propongono parole con un modello linguistico in cloud. Le scale di indizi graduati esistono, ma nelle app per gli esercizi di denominazione, non dentro la conversazione.
+
+In una ricerca di dicembre 2026 non abbiamo trovato sistemi che mettano insieme l'indizio minimo in conversazione, la parola intera presa solo da un vocabolario personale, l'esecuzione interamente sul telefono senza conservare nulla, l'italiano e un consenso revocabile anche sui modelli. Analisi completa, con i limiti della ricerca: [`research/07-lavori-correlati.md`](research/07-lavori-correlati.md).
+
 ## Principi
 
 - **Tutto sul dispositivo.** Nessuna chiamata cloud per voce, testo o dati d'uso. Un componente che richiede il cloud viene scartato.
@@ -127,6 +133,8 @@ Le dipendenze e i modelli di terzi hanno le loro licenze; vedi [`research/03-sta
 People with Parkinson's disease or mild cognitive impairment often freeze mid-sentence: the word or name does not come, the pause grows, and stress makes it longer. Many stop joining conversations.
 
 Eco Mnemonico is a research project for an iPhone app, later paired with a small open-hardware wearable, that notices a freeze as it starts and offers the *smallest sufficient cue*: an echo of the last phrase, the category, or the first sound of the word. The full word comes only from a personal vocabulary entered by the user and their family. Speech recognition (whisper.cpp), voice-activity detection (Silero VAD) and the freeze detector all run on the device. No audio or text leaves the phone.
+
+Real-time stall detection itself is not new (at least one public prototype fuses verbatim transcription and VAD), and graded cueing hierarchies exist in naming-practice apps. What we did not find, in a December 2026 search, is the combination of in-conversation minimal cues, whole words drawn only from a personal vocabulary, fully on-device processing with nothing stored, Italian, and model-level consent withdrawal (see `research/07-lavori-correlati.md`).
 
 Two commitments shape the design: everything runs locally, and consent to research data can be withdrawn in practice. When a participant withdraws, their data is deleted and the fine-tune is re-run from the public base model without it.
 

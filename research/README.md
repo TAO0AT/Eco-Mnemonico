@@ -19,8 +19,9 @@ La ricerca fatta da marzo a dicembre 2026, ordinata per tema. Gran parte è nata
 4. [Dataset italiani](04-dataset-italiani.md): FRA, AKiD, Anchise 2022, CIPP-ma, PROCESS
 5. [Numeri di contesto](05-numeri-di-contesto.md): quante persone, con le fonti corrette
 6. [Hardware](06-hardware.md): dal Guscio al satellite indossabile
-7. [Ipotesi aperte](ipotesi-aperte.md)
-8. [Correzioni](correzioni.md): cosa avevamo sbagliato e come l'abbiamo scoperto
+7. [Lavori correlati](07-lavori-correlati.md): progetti, studi, brevetti e prodotti vicini, verificati
+8. [Ipotesi aperte](ipotesi-aperte.md)
+9. [Correzioni](correzioni.md): cosa avevamo sbagliato e come l'abbiamo scoperto
 
 ## Regole
 
