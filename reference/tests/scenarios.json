@@ -1,0 +1,23 @@
+{
+  "_nota": "Scenari SINTETICI, scritti a mano. Nessuna frase proviene da registrazioni o trascrizioni di persone reali. Le soglie del rilevatore non sono calibrate: questi scenari fissano il comportamento atteso, non ne dimostrano l'efficacia.",
+  "scenarios": [
+    {"id": "v2-01", "words": "e poi siamo andati e allora", "silence_s": 1.1, "speech_prob": null, "expected": "freeze", "origin": "test v2, marzo 2026", "note": "congiunzione finale"},
+    {"id": "v2-02", "words": "è venuto il figlio di come si chiama", "silence_s": 1.5, "speech_prob": null, "expected": "freeze", "origin": "test v2, marzo 2026", "note": "espressione di ricerca"},
+    {"id": "v2-03", "words": "fa freddo oggi vero", "silence_s": 1.8, "speech_prob": null, "expected": "natural", "origin": "test v2, marzo 2026", "note": "DIVERGE dal test v2, che lo segnava come blocco. Una domanda di conferma passa il turno all'interlocutore: intervenire sarebbe un errore. Da verificare con i logopedisti (H-02)."},
+    {"id": "v2-04", "words": "va bene grazie", "silence_s": 0.6, "speech_prob": null, "expected": "natural", "origin": "test v2, marzo 2026", "note": "pausa breve dopo frase completa"},
+    {"id": "v2-05", "words": "siamo usciti presto e poi", "silence_s": 2.3, "speech_prob": null, "expected": "freeze", "origin": "test v2, marzo 2026", "note": "frase sospesa su 'poi'"},
+    {"id": "v2-06", "words": "mi sono tagliata i capelli", "silence_s": 0.4, "speech_prob": null, "expected": "natural", "origin": "test v2, marzo 2026", "note": "pausa breve dopo frase completa"},
+    {"id": "v2-07", "words": "il dottore ha detto che devo prendere la", "silence_s": 1.3, "speech_prob": null, "expected": "freeze", "origin": "test v2, marzo 2026", "note": "articolo finale"},
+    {"id": "v2-08", "words": "era una persona tanto cara insomma", "silence_s": 1.7, "speech_prob": null, "expected": "freeze", "origin": "test v2, marzo 2026", "note": "riempitivo finale e pausa lunga"},
+
+    {"id": "v3-01", "words": "stamattina sono andata al mercato", "silence_s": 2.0, "speech_prob": null, "expected": "natural", "origin": "nuovo, dicembre 2026", "note": "pausa lunga dopo frase completa"},
+    {"id": "v3-02", "words": "ieri ho visto la", "silence_s": 1.0, "speech_prob": 0.9, "expected": "natural", "origin": "nuovo, dicembre 2026", "note": "il VAD sente voce: la persona sta riprendendo"},
+    {"id": "v3-03", "words": "ho parlato a lungo con", "silence_s": 1.2, "speech_prob": 0.6, "expected": "natural", "origin": "nuovo, dicembre 2026", "note": "fascia media: incompleta ma il VAD non è quieto, si aspetta"},
+    {"id": "v3-04", "words": "e allora siamo andati da", "silence_s": 1.8, "speech_prob": 0.1, "expected": "freeze", "origin": "nuovo, dicembre 2026", "note": "preposizione finale, silenzio lungo"},
+    {"id": "v3-05", "words": "abbiamo mangiato proprio bene", "silence_s": 1.8, "speech_prob": 0.4, "expected": "freeze", "origin": "nuovo, dicembre 2026", "note": "LIMITE NOTO: la regola 'voce interrotta di recente' produce probabilmente un falso positivo su una frase completa. Lo scenario documenta il comportamento attuale della v3 e motiva la calibrazione (H-02)."},
+    {"id": "v3-06", "words": "quel posto dove andavamo non mi viene", "silence_s": 0.9, "speech_prob": 0.2, "expected": "freeze", "origin": "nuovo, dicembre 2026", "note": "espressione di ricerca, già dalla fascia media"},
+    {"id": "v3-07", "words": "siamo stati dall'", "silence_s": 1.6, "speech_prob": null, "expected": "freeze", "origin": "nuovo, dicembre 2026", "note": "articolo eliso isolato (es. trascrizione 'dall'')"},
+    {"id": "v3-08", "words": "", "silence_s": 3.0, "speech_prob": null, "expected": "natural", "origin": "nuovo, dicembre 2026", "note": "nessuna parola ancora detta"},
+    {"id": "v3-09", "words": "mi passi il", "silence_s": 0.7, "speech_prob": 0.0, "expected": "natural", "origin": "nuovo, dicembre 2026", "note": "sotto 0,8 s non si interviene mai"}
+  ]
+}

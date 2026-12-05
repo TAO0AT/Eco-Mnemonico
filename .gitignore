@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+# Mai dati reali nel repository (docs/07-dati.md)
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+data/
+recordings/

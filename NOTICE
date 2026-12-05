@@ -1,0 +1,9 @@
+Eco Mnemonico
+Copyright 2026 the Eco Mnemonico contributors
+
+Code is licensed under the Apache License, Version 2.0 (see LICENSE).
+Documentation and research notes are licensed under CC BY 4.0 (see LICENSE-docs.md).
+
+Third-party projects referenced in this repository (whisper.cpp, llama.cpp,
+Silero VAD, language models, speech corpora) are not included and keep their
+own licenses.
