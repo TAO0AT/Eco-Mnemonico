@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Se usi questo lavoro, citalo così. If you use this work, please cite it as below."
+title: "Eco Mnemonico: on-device cues for word-finding freezes in Parkinson's and MCI"
+authors:
+  - family-names: Filosto
+    given-names: Giorgio
+repository-code: "https://github.com/TAO0AT/eco-mnemonico"
+license: Apache-2.0
+date-released: 2026-12-05
+keywords:
+  - assistive technology
+  - word-finding
+  - Parkinson's disease
+  - mild cognitive impairment
+  - on-device speech recognition
+  - privacy

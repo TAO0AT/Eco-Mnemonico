@@ -105,6 +105,10 @@ research/    la ricerca fatta finora, ordinata per tema, con fonti e ipotesi ape
 reference/   implementazione di riferimento in Python del rilevatore e del selettore di indizi
 ```
 
+## Chi c'è dietro
+
+Il progetto è ideato e mantenuto da **Giorgio Filosto**, fisioterapista e sviluppatore indipendente. Nel lavoro clinico vede spesso la stessa scena: una persona si ferma a metà frase, la parola non arriva, e lo stress del momento allunga il blocco.
+
 ## Contribuire
 
 Il progetto cerca soprattutto:
@@ -139,3 +143,5 @@ Real-time stall detection itself is not new (at least one public prototype fuses
 Two commitments shape the design: everything runs locally, and consent to research data can be withdrawn in practice. When a participant withdraws, their data is deleted and the fine-tune is re-run from the public base model without it.
 
 **Status (December 2026):** research and design documented; a dependency-free Python reference implementation of the hybrid freeze detector and the cue ladder, tested only on synthetic Italian scenarios. No end-to-end iOS app and no user testing yet. Documentation is in Italian; issues in English are welcome.
+
+Maintained by **Giorgio Filosto**, physiotherapist and independent builder.

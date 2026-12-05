@@ -4,7 +4,7 @@ La documentazione e le note di ricerca di questo repository (le cartelle `docs/`
 
 Testo legale: https://creativecommons.org/licenses/by/4.0/legalcode.it
 
-Puoi condividere e adattare questi materiali per qualsiasi scopo, anche commerciale, a condizione di citare la fonte ("Eco Mnemonico contributors"), fornire un link alla licenza e indicare se hai apportato modifiche.
+Puoi condividere e adattare questi materiali per qualsiasi scopo, anche commerciale, a condizione di citare la fonte ("Giorgio Filosto e i contributori di Eco Mnemonico"), fornire un link alla licenza e indicare se hai apportato modifiche.
 
 Il codice (cartella `reference/`) è rilasciato con licenza Apache-2.0: vedi [LICENSE](LICENSE).
 
